@@ -36,17 +36,20 @@ A modern web-based Visitor Management System designed to digitize visitor regist
 
 ## 📂 Project Structure
 
-```text
-Police-Query-Management-System/
+Digital-Visitor-Management-System/
 │
-├── index.html
-├── login.html
-├── dashboard.html
-├── app.py
 ├── README.md
-├── assets/
-├── screenshots/
-└── other project files
+├── index.html
+├── admin_dashboard.html
+├── style.css
+├── script.js
+├── data.js
+├── maharashtra_police_logo.jpg
+├── Home.png
+├── login.png
+└── dashboard.png
+```
+
 ```
 
 ---
@@ -54,20 +57,13 @@ Police-Query-Management-System/
 ## 📸 Screenshots
 
 ### Home Page
-
-![Home Page](screenshots/home.png)
+![Home Page](Home.png)
 
 ### Login Page
-
-![Login Page](screenshots/login.png)
+![Login Page](login.png)
 
 ### Dashboard
-
-![Dashboard](screenshots/dashboard.png)
-
-> Replace the above images with actual project screenshots.
-
----
+![Dashboard](dashboard.png)
 
 ## ⚙️ Installation & Usage
 
