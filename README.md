@@ -1,45 +1,125 @@
-# 🚔 SelectionSet - Police Query Management System
+# 🛡️ VISTAL – Digital Visitor Management System
 
-A web-based Police Query Management System developed during the Sangli Hackathon.
+### SP Office, Sangli | Maharashtra Police
 
-## 📌 Features
+A modern web-based Visitor Management System designed to digitize visitor registration, complaint/query handling, and administrative operations at the SP Office, Sangli. The system reduces paperwork, improves transparency, and enables efficient visitor tracking through a user-friendly interface.
 
-- Visitor Complaint Registration
-- Query Management
-- Admin Dashboard
-- Complaint Tracking
-- Responsive User Interface
+---
+
+## 🚀 Features
+
+* 👤 Visitor Registration System
+* 📄 Digital Complaint & Query Submission
+* 🔍 Real-Time Status Tracking
+* 🎫 QR-Based Visitor Token Generation
+* 📷 Photo Capture During Registration
+* 🌐 English & Marathi Language Support
+* 📊 Admin Dashboard with Analytics
+* 🏢 Multi-Department Support
+* 📤 Document Upload Facility
+* 🔐 Secure Admin Login Panel
+
+---
 
 ## 🛠️ Technologies Used
 
-- HTML5
-- CSS3
-- JavaScript
-- Local Storage
+| Technology   | Purpose                     |
+| ------------ | --------------------------- |
+| HTML5        | Structure & Layout          |
+| CSS3         | Styling & Responsive Design |
+| JavaScript   | Functionality & Validation  |
+| Chart.js     | Dashboard Analytics         |
+| QRCode.js    | QR Code Generation          |
+| Font Awesome | Icons                       |
+
+---
 
 ## 📂 Project Structure
 
-```
-SangliHackathon/
+```text
+Police-Query-Management-System/
 │
 ├── index.html
-├── admin_dashboard.html
-├── style.css
-├── script.js
-├── data.js
-├── maharashtra_police_logo.jpg
-│
-├── Admin/
-├── Visitor/
-└── Query/
+├── login.html
+├── dashboard.html
+├── app.py
+├── README.md
+├── assets/
+├── screenshots/
+└── other project files
 ```
 
-## 🚀 How to Run
+---
 
-1. Download project
-2. Extract files
-3. Open index.html in browser
+## 📸 Screenshots
 
-## 👨‍💻 Team Project
+### Home Page
 
-Developed for Sangli Hackathon.
+![Home Page](screenshots/home.png)
+
+### Login Page
+
+![Login Page](screenshots/login.png)
+
+### Dashboard
+
+![Dashboard](screenshots/dashboard.png)
+
+> Replace the above images with actual project screenshots.
+
+---
+
+## ⚙️ Installation & Usage
+
+1. Clone the repository:
+
+```bash
+git clone https://github.com/YOUR_USERNAME/Police-Query-Management-System.git
+```
+
+2. Open the project folder.
+
+3. Run the application:
+
+```bash
+python app.py
+```
+
+4. Open the browser and access the application.
+
+---
+
+## 🎯 Objectives
+
+* Eliminate manual visitor registration.
+* Improve record management and accessibility.
+* Provide transparency in complaint/query processing.
+* Reduce waiting time for visitors.
+* Enhance administrative efficiency.
+
+---
+
+## 🔮 Future Enhancements
+
+* Aadhaar-based Authentication
+* SMS/Email Notifications
+* Cloud Database Integration
+* Mobile Application Support
+* AI-Based Query Classification
+
+---
+
+## 👨‍💻 Developed By
+
+**Team VISTAL**
+Rajarambapu Institute of Technology (RIT), Islampur
+
+---
+
+## 📄 License
+
+This project was developed for academic and demonstration purposes as part of a hackathon initiative.
+
+---
+
+⭐ If you found this project useful, consider giving it a star on GitHub.
