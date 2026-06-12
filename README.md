@@ -65,23 +65,15 @@ Digital-Visitor-Management-System/
 ### Dashboard
 ![Dashboard](dashboard.png)
 
-## ⚙️ Installation & Usage
+## ⚙️ How to Run
 
-1. Clone the repository:
+1. Download the project files.
+2. Extract the ZIP file (if applicable).
+3. Open the project folder.
+4. Double-click `index.html` to launch the application in your browser.
 
-```bash
-git clone https://github.com/YOUR_USERNAME/Police-Query-Management-System.git
-```
+Alternatively, open the project in VS Code and use Live Server for a better development experience.
 
-2. Open the project folder.
-
-3. Run the application:
-
-```bash
-python app.py
-```
-
-4. Open the browser and access the application.
 
 ---
 
